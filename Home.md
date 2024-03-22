@@ -2,7 +2,7 @@ Welcome to the technical-writing wiki!
 
 # Table of Contents
 1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](#Heading-3)
+2. [My topic subtitle](#task)
 
  
 # Heading 1 
