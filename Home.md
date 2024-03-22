@@ -59,3 +59,4 @@ _In this section provide a brief summary of the reference information plan to pr
 _Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
 
 
+Contact: [bin.li@thalesgroup.com](mailto: bin.li@thalesgroup.com)
