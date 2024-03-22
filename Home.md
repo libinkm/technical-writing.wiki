@@ -20,7 +20,7 @@ Here is my text.
 
 <div align="left>
    <a href="https://www.youtube.com/watch?v=l4XWtxqiKQs">
-      <img src="https://img.youtube.com/vi/l4XWtxqiKQs/o.jpg" style="width:100%;">
+      <img src="https://img.youtube.com/vi/l4XWtxqiKQs/0.jpg" style="width:100%;">
    </a>
 </div>
 
