@@ -18,7 +18,7 @@ Here is my text.
 
 ### Heading 3
 
-<div align="left>
+<div align="left">
    <a href="https://www.youtube.com/watch?v=l4XWtxqiKQs">
       <img src="https://img.youtube.com/vi/l4XWtxqiKQs/0.jpg" style="width:100%;">
    </a>
