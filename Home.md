@@ -2,7 +2,9 @@ Welcome to the technical-writing wiki!
 
 # Table of Contents
 1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](#task)
+2. [Template-Concept](#concept)
+3. [Template-Task](#task)
+4. [Template-Reference](#reference)
 
  
 # Heading 1 
